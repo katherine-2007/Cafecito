@@ -1,0 +1,494 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafecito - Un Proyecto de Agroinversiones S.A.S</title>
+    <meta name="description"
+        content="Cafecito es un proyecto dedicado a compartir la pasiÃ³n por el buen cafÃ©, nuestras fincas y el proceso de producciÃ³n agroinversora.">
+    <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, y Dancing Script para las cursivas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <!-- VinculaciÃ³n del CSS externo -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- BARRA INFORMATIVA SUPERIOR -->
+    <div class="top-bar">
+        <span>Un Proyecto de Agroinversiones S.A.S</span>
+    </div>
+
+    <!-- ENCABEZADO DE NAVEGACIÃ“N -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logotipo utilizando la imagen oficial provista -->
+            <a href="#" class="logo" aria-label="Cafecito Inicio">
+                <img src="../Imagenes/BLANCO%20CAFECITO1@300x.png" 
+                alt="Cafecito" class="logo-img">
+            </a>
+
+            <!-- BotÃ³n de MenÃº MÃ³vil (Hamburguesa) -->
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menÃº de navegaciÃ³n">
+                <span class="hamburger"></span>
+            </button>
+
+            <!-- MenÃº de NavegaciÃ³n -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#fincas">Nuestras fincas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR DE VIDEO DE FONDO (Toda la pantalla) -->
+    <div class="video-background-container">
+        <!-- 
+            ========================================================================
+            INICIO: ÃREA DONDE COLOCAR TU VIDEO DE FONDO COMPLETO
+            ========================================================================
+            Para poner tu video de fondo completo:
+            1. Si es un archivo local (ej. video.mp4), reemplaza el bloque 'video-placeholder' 
+               por la etiqueta de abajo:
+               
+               <video class="bg-video" autoplay muted loop playsinline>
+                   <source src="nombre-de-tu-video.mp4" type="video/mp4">
+                   Tu navegador no soporta la reproducciÃ³n de video.
+               </video>
+               
+            2. Si es un video de YouTube o Vimeo como fondo:
+            
+               <iframe class="bg-video" src="https://www.youtube.com/embed/TU_ID_DE_VIDEO?autoplay=1&mute=1&loop=1&playlist=TU_ID_DE_VIDEO&controls=0&showinfo=0&rel=0" 
+                       frameborder="0" allow="autoplay; encrypted-media" allowfullscreen>
+               </iframe>
+            ========================================================================
+        -->
+
+        <!-- Contenedor del video real (Casi a pantalla completa) -->
+        <div class="video-wrapper">
+            <video class="bg-video" autoplay muted loop playsinline>
+                <source src="../Video/0730-1-2.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducciÃ³n de video.
+            </video>
+            <!-- Capa superpuesta para asegurar que el texto sea legible sobre el video -->
+            <div class="video-overlay"></div>
+        </div>
+        <!-- ========================================================================
+             FIN: ÃREA DONDE COLOCAR TU VIDEO DE FONDO COMPLETO
+             ========================================================================
+        -->
+        <!-- TEXTO FLOTANTE SOBRE EL VIDEO -->
+        <div class="hero-text-overlay">
+            <h2 class="hero-title">Sabor e Innovacion</h2>
+            <a href="#productos" class="btn-orange">Ver productos</a>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content" id="inicio">
+        <section class="partners-section">
+            <h2 class="partners-subtitle">Nuestros Aliados</h2>
+
+            <div class="partners-carousel-wrapper">
+                <div class="carousel-viewport">
+                    <div class="partners-logos" id="carouselTrack">
+                        <!-- Logos originales -->
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/imagen de logo 1.webp" alt="LATIR">
+                        </div>
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Logo%20Cafe%20de%20colombia.png" alt="CafÃ© de Colombia">
+                        </div>
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Amatteo.png" alt="Amatteccafe">
+                        </div>
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Renacerfarm.png" alt="Renacerfarm" style="width: 200px; height: auto;">
+                        </div>
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Mendieta.png" alt="Mendieta"style="width: 200px; height: auto;">
+                        </div>
+                         <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Lavoragine.png" alt="Lavoragine" class="logo-lavoragine">
+                        </div>
+                         <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Lubin.png" alt="Lubin"style="width: 200px; height: auto;">
+                        </div>
+
+
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/imagen de logo 1.webp" alt="LATIR">
+                        </div>
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Logo%20Cafe%20de%20colombia.png" alt="CafÃ© de Colombia">
+                        </div>
+                        <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Amatteo.png" alt="Amatteccafe">
+                        </div>
+                         <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Renacerfarm.png" alt="Renacerfarm"style="width: 200px; height: auto;">
+                        </div>
+                         <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Mendieta.png" alt="Mendieta   "style="width: 200px; height: auto;">
+                        </div>
+                         <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Lavoragine.png" alt="Lavoragine" class="logo-lavoragine">
+                        </div>
+                         <div class="logo-item">
+                            <img loading="lazy" src="../Imagenes/Lubin.png" alt="Lubin"style="width: 200px; height: auto;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÃ“N PRODUCTOS -->
+        <section id="productos" class="page-content">
+            <h2 class="page-title">Nuestros Productos</h2>
+            <div class="products-grid">
+                <!-- PRODUCTO DE EJEMPLO 1 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img loading="lazy" src="../Imagenes/foto1.jpg" alt="CafÃ© Especial" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">CafÃ© Especial Tostado</h3>
+                        <p class="product-description">Un cafÃ© con notas a chocolate, caramelo y un toque cÃ­trico. Cultivado en nuestras fincas a 1,800 msnm.</p>
+                        <span class="product-price">$25,000 COP</span>
+                        <a href="https://wa.me/573175163670" target="_blank" class="btn-product">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO DE EJEMPLO 2 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img loading="lazy" src="../Imagenes/foto2.jpg" alt="CafÃ© Tradicional" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">CafÃ© Tradicional Molido</h3>
+                        <p class="product-description">El sabor clÃ¡sico del Huila. Perfecto para el tinto de todas las maÃ±anas con un cuerpo redondo y balanceado.</p>
+                        <span class="product-price">$18,000 COP</span>
+                        <a href="https://wa.me/573175163670" target="_blank" class="btn-product">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÃ“N BLOG -->
+        <section id="blog" class="page-content">
+            <div class="blog-container">
+                <h2 class="page-title">Blog Cafecito</h2>
+
+                <!-- BLOG DESTACADO (Hero) -->
+                <section class="blog-hero">
+                    <div class="blog-hero-image">
+                        <div class="farm-carousel-track">
+                        <img loading="lazy" src="../Imagenes/foto1.jpg" alt="Caf de Especialidad" class="farm-slide active">
+                        <img loading="lazy" src="../Imagenes/foto4.jpg" alt="Caf de Especialidad" class="farm-slide">
+                        <img loading="lazy" src="../Imagenes/foto6.jpg" alt="Caf de Especialidad" class="farm-slide">
+                    </div>
+                    </div>
+                    <div class="blog-hero-content">
+                        <span class="blog-category">Novedades</span>
+                        <h2>El futuro del caf de especialidad en Huila</h2>
+                        <p>Descubre cmo nuestros productores estn revolucionando los procesos de fermentacin para llevar a tu taza perfiles de sabor nicos y exticos.</p>
+                        <div class="blog-meta">
+                            <span class="blog-date">12 Agosto, 2026</span>
+                            <a href="#" class="btn-read-more">Leer artculo completo &rarr;</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- GRID DE 6 BLOGS -->
+                <section class="blog-grid-section">
+                    <h3 class="section-subtitle">Ãšltimas Publicaciones</h3>
+                    <div class="blog-grid">
+                        
+                        <!-- Blog 1 -->
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <div class="farm-carousel-track" style="height:100%">
+                                <img loading="lazy" src="../Imagenes/foto2.jpg" alt="Proceso de recoleccin" class="farm-slide active">
+                                <img loading="lazy" src="../Imagenes/foto3.png" alt="Proceso de recoleccin" class="farm-slide">
+                            </div>
+                            </div>
+                            <div class="blog-card-content">
+                                <span class="blog-category">Cultura Cafetera</span>
+                                <h4>El arte de la recoleccin manual</h4>
+                                <p>Por qu seleccionar slo las cerezas ms maduras marca la diferencia en cada lote.</p>
+                                <span class="blog-date">5 Agosto, 2026</span>
+                            </div>
+                        </article>
+
+                        <!-- Blog 2 -->
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <div class="farm-carousel-track" style="height:100%">
+                                <img loading="lazy" src="../Imagenes/foto5.jpg" alt="Tueste" class="farm-slide active">
+                                <img loading="lazy" src="../Imagenes/foto8.jpg" alt="Tueste" class="farm-slide">
+                            </div>
+                            </div>
+                            <div class="blog-card-content">
+                                <span class="blog-category">Procesos</span>
+                                <h4>La magia detrs del tueste medio</h4>
+                                <p>Encontrando el balance perfecto entre acidez, dulzor y cuerpo para nuestro caf.</p>
+                                <span class="blog-date">28 Julio, 2026</span>
+                            </div>
+                        </article>
+
+                        <!-- Blog 3 -->
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <div class="farm-carousel-track" style="height:100%">
+                                <img loading="lazy" src="../Imagenes/foto6.jpg" alt="Recetas" class="farm-slide active">
+                                <img loading="lazy" src="../Imagenes/foto9.jpg" alt="Recetas" class="farm-slide">
+                            </div>
+                            </div>
+                            <div class="blog-card-content">
+                                <span class="blog-category">Recetas</span>
+                                <h4>Cold Brew: Refresca tus tardes</h4>
+                                <p>Aprende a preparar una extraccin en fro perfecta para los das ms calurosos.</p>
+                                <span class="blog-date">15 Julio, 2026</span>
+                            </div>
+                        </article>
+
+                        <!-- Blog 4 -->
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <div class="farm-carousel-track" style="height:100%">
+                                <img loading="lazy" src="../Imagenes/foto7.jpg" alt="Fincas" class="farm-slide active">
+                                <img loading="lazy" src="../Imagenes/rubiela.JPG" alt="Fincas" class="farm-slide">
+                            </div>
+                            </div>
+                            <div class="blog-card-content">
+                                <span class="blog-category">Nuestras Fincas</span>
+                                <h4>Un da en la Finca El Futuro</h4>
+                                <p>Conoce de cerca dnde nace nuestra lnea extica y a las familias que lo hacen posible.</p>
+                                <span class="blog-date">2 Julio, 2026</span>
+                            </div>
+                        </article>
+
+                        <!-- Blog 5 -->
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <div class="farm-carousel-track" style="height:100%">
+                                <img loading="lazy" src="../Imagenes/foto8.jpg" alt="Sostenibilidad" class="farm-slide active">
+                                <img loading="lazy" src="../Imagenes/foto11.JPG" alt="Sostenibilidad" class="farm-slide">
+                            </div>
+                            </div>
+                            <div class="blog-card-content">
+                                <span class="blog-category">Sostenibilidad</span>
+                                <h4>Caf amigable con las aves</h4>
+                                <p>Cmo nuestros cultivos bajo sombra protegen la biodiversidad de la regin del Huila.</p>
+                                <span class="blog-date">20 Junio, 2026</span>
+                            </div>
+                        </article>
+
+                        <!-- Blog 6 -->
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <div class="farm-carousel-track" style="height:100%">
+                                <img loading="lazy" src="../Imagenes/foto9.jpg" alt="Preparacin" class="farm-slide active">
+                                <img loading="lazy" src="../Imagenes/foto22.JPG" alt="Preparacin" class="farm-slide">
+                            </div>
+                            </div>
+                            <div class="blog-card-content">
+                                <span class="blog-category">Tips de Barista</span>
+                                <h4>Mejora tu filtrado en casa (V60)</h4>
+                                <p>Tres errores comunes al preparar caf filtrado y cmo solucionarlos como un experto.</p>
+                                <span class="blog-date">10 Junio, 2026</span>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- NEWSLETTER SECTION -->
+                <section class="newsletter-section">
+                    <div class="newsletter-content">
+                        <h3>Ãšnete a la familia Cafecito</h3>
+                        <p>Suscrbete a nuestro boletn para recibir contenido exclusivo, nuevas recetas y ofertas en nuestros cafÃ©s de especialidad.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Tu correo electrnico" required>
+                            <button type="submit" class="btn-subscribe">Suscribirme</button>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- SECCIÃ“N FINCAS -->
+        <section id="fincas" class="page-content">
+            <h2 class="page-title">Nuestras Fincas</h2>
+            
+            <!-- FINCA 1: LA RUBIELA -->
+            <section class="farm-details-section">
+                <div class="farm-info">
+                    <h3>Finca La Rubiela</h3>
+                    <p class="farm-description">
+                        Finca madre de Cafecito, una finca que hace parte de nuestra pasiÃ³n por el buen cafÃ©, 8 hectÃ¡reas cultivadas, con variedades que expresan la riqueza y diversidad de nuestro origen.<br><br>
+                        â€¢ Caturra Chiroso<br>
+                        â€¢ Bourbon Papayo<br>
+                        â€¢ Castillo Tambo<br>
+                        â€¢ CatuaÃ­
+                    </p>
+                    <p class="farm-location">
+                        ðŸ“  Finca La Rubiela | Pitalito Huila, Colombia
+                    </p>
+                </div>
+                <div class="farm-carousel">
+                    <div class="farm-carousel-track">
+                        <img src="../Imagenes/rubiela.JPG" alt="Finca La Rubiela" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto5.jpg" alt="Finca La Rubiela" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto6.jpg" alt="Finca La Rubiela" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto7.jpg" alt="Finca La Rubiela" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto8.jpg" alt="Finca La Rubiela" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto9.jpg" alt="Finca La Rubiela" class="farm-slide" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <!-- FINCA 2: EL FUTURO (ZIGZAG) -->
+            <section class="farm-details-section reverse">
+                <div class="farm-info">
+                    <h3>Finca El Futuro</h3>
+                    <p class="farm-description">
+                        Un espacio dedicado a la innovaciÃ³n y al futuro del cafÃ© de especialidad.
+                    </p>
+                    <p class="farm-location">
+                        ðŸ“  Finca El Futuro | Pitalito Huila, Colombia
+                    </p>
+                </div>
+                <div class="farm-carousel">
+                    <div class="farm-carousel-track">
+                        <img src="../Imagenes/foto1.jpg?v=4" alt="Finca El Futuro" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto2.jpg?v=4" alt="Finca El Futuro" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto3.png" alt="Finca El Futuro" class="farm-slide" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <!-- FINCA 3: LA VORÃGINE -->
+            <section class="farm-details-section">
+                <div class="farm-info">
+                    <h3>Finca La VorÃ¡gine</h3>
+                    <p class="farm-description">
+                        Nuestra tierra con historia y tradiciÃ³n cafetera, donde la naturaleza y el cafÃ© conviven en armonÃ­a perfecta.
+                    </p>
+                    <p class="farm-location">
+                        ðŸ“  Finca La VorÃ¡gine | Pitalito Huila, Colombia
+                    </p>
+                </div>
+                <div class="farm-carousel">
+                    <div class="farm-carousel-track">
+                        <img src="../Imagenes/foto1111.JPG" alt="Finca La VorÃ¡gine" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto11111.JPG" alt="Finca La VorÃ¡gine" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto111.JPG" alt="Finca La VorÃ¡gine" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto11.JPG" alt="Finca La VorÃ¡gine" class="farm-slide" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <!-- FINCA 4: RENACER (ZIGZAG) -->
+            <section class="farm-details-section reverse">
+                <div class="farm-info">
+                    <h3>Finca Renacer</h3>
+                    <p class="farm-description">
+                        Un renacer para el cafÃ© colombiano. Tierras fÃ©rtiles cultivadas con esperanza y manos trabajadoras.
+                    </p>
+                    <p class="farm-location">
+                        ðŸ“  Finca Renacer | Pitalito Huila, Colombia
+                    </p>
+                </div>
+                <div class="farm-carousel">
+                    <div class="farm-carousel-track">
+                        <img src="../Imagenes/foto22.JPG" alt="Finca Renacer" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto222.JPG" alt="Finca Renacer" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto2222.JPG" alt="Finca Renacer" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto2202.JPG" alt="Finca Renacer" class="farm-slide" loading="lazy">
+                        <img src="../Imagenes/foto220.JPG" alt="Finca Renacer" class="farm-slide" loading="lazy">
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- BANNER PRE-PIE DE PÃGINA CON EL LOGO -->
+    <div class="pre-footer">
+        <img loading="lazy" src="../Imagenes/BLANCO%20CAFECITO1@300x.png" alt="Cafecito Logo">
+    </div>
+
+    <!-- PIE DE PÃGINA -->
+    <footer class="main-footer">
+        <p>Correo : cafecitohuila@gmail.com</p>
+        <p>&copy; 2026 Cafecito. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- REDES SOCIALES FLOTANTES -->
+    <div class="floating-social">
+        <a href="https://www.facebook.com/cafecitohuila/?ref=PROFILE_EDIT_xav_ig_profile_page_web#" aria-label="Facebook" target="_blank"><img loading="lazy" src="../Imagenes/Facebook.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com/cafecito_huila/" aria-label="Instagram" target="_blank"><img loading="lazy" src="../Imagenes/Instagram.png" alt="Instagram"></a>
+        <a href="https://wa.me/573175163670" aria-label="WhatsApp" target="_blank"><img loading="lazy" src="../Imagenes/WhatSapp.png" alt="WhatsApp"></a>
+        
+    </div>
+
+    <!-- MODAL DE REPRODUCTOR DE VIDEO (SIMULADO O CON IFRAME/VIDEO REAL) -->
+    <div class="video-modal" id="videoModal" style="display: none;">
+        <div class="video-modal-backdrop" id="modalBackdrop"></div>
+        <div class="video-modal-container">
+            <button class="video-modal-close" id="modalClose" aria-label="Cerrar reproductor">&times;</button>
+            <div class="video-modal-body">
+                <!-- 
+                    ========================================================================
+                    INICIO: ÃREA DEL VIDEO EN EL MODAL
+                    ========================================================================
+                    Si deseas que al presionar el botÃ³n "Simular Video" se abra un reproductor real:
+                    Sustituye la estructura 'simulated-player-modal' de abajo por tu video o iframe:
+                    
+                    <video class="modal-real-video" controls autoplay playsinline>
+                        <source src="nombre-de-tu-video.mp4" type="video/mp4">
+                    </video>
+                    
+                    o por un iframe de YouTube/Vimeo:
+                    
+                    <iframe class="modal-real-video" src="https://www.youtube.com/embed/TU_ID_DE_VIDEO?autoplay=1" 
+                            frameborder="0" allow="autoplay; encrypted-media" allowfullscreen>
+                    </iframe>
+                    ========================================================================
+                -->
+                <div class="simulated-player-modal">
+                    <div class="loading-spinner"></div>
+                    <h3>Cargando video Cafecito...</h3>
+                    <p>Espacio preparado para reproducir tu video promocional.</p>
+                    <p class="source-info">Edita <code>index.html</code> para agregar tu video o iframe real en este
+                        modal.</p>
+                </div>
+                <!-- ========================================================================
+                     FIN: ÃREA DEL VIDEO EN EL MODAL
+                     ========================================================================
+                -->
+            </div>
+        </div>
+    </div>
+
+    <!-- VinculaciÃ³n del JS externo -->
+    <script src="../script.js"></script>
+
+    <!-- BOTÃ“N WHATSAPP EXCLUSIVO -->
+    <a href="https://wa.me/573175163670" class="whatsapp-float" target="_blank" aria-label="EscrÃ­benos por WhatsApp">
+        <img loading="lazy" src="../Imagenes/WhatSapp.png" alt="WhatsApp">
+    </a>
+</body>
+
+</html>
+    
