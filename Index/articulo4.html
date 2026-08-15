@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artículo del Blog - Cafecito</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .article-container {
+            max-width: 900px;
+            margin: 120px auto 60px auto;
+            padding: 0 20px;
+        }
+        .article-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .article-category {
+            color: var(--color-orange-primary);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+        }
+        .article-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #333;
+            margin: 15px 0;
+            line-height: 1.2;
+        }
+        .article-meta {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        .article-content {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #444;
+        }
+        .article-content p {
+            margin-bottom: 25px;
+        }
+        /* Carrusel específico para el artículo */
+        .article-carousel {
+            margin-bottom: 40px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .article-carousel-track {
+            position: relative;
+            height: 700px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- BARRA INFORMATIVA SUPERIOR -->
+    <div class="top-bar">
+        <span>Un Proyecto de Agroinversiones S.A.S</span>
+    </div>
+
+    <!-- ENCABEZADO DE NAVEGACIÓN -->
+    <header class="main-header" style="background-color: var(--color-header-bg);">
+        <div class="header-container">
+            <a href="Inicio.html" class="logo" aria-label="Cafecito Inicio">
+                <img src="../Imagenes/BLANCO%20CAFECITO1@300x.png" alt="Cafecito" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú de navegación">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="Inicio.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="fincas.html">Nuestras fincas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO DEL ARTÍCULO -->
+    <div class="page-content" style="padding-top: 120px; min-height: 100vh;">`n    <main class="article-container" style="margin-top: 0;">
+        
+        <header class="article-header">
+            <span class="article-category">Cultura Cafetera</span>
+            <h1 class="article-title">Mesa de Catacion</h1>
+            <div class="article-meta">
+                <span>Publicado el 13 Agosto, 2026</span> | <span>Cafecito</span>
+            </div>
+        </header>
+
+        <!-- CARRUSEL DE FOTOS DEL ARTÍCULO -->
+        <div class="article-carousel">
+            <div class="farm-carousel-track article-carousel-track">
+                <!-- Puedes cambiar estas imágenes por las que quieras mostrar en tu artículo -->
+                <img loading="lazy" src="../Imagenes/mesa1.jpg" alt="mesa1" class="farm-slide active">
+                <img loading="lazy" src="../Imagenes/mesa2.jpg" alt="mesa2" class="farm-slide">
+                <img loading="lazy" src="../Imagenes/mesa3.jpg" alt="mesa3" class="farm-slide">
+                <img loading="lazy" src="../Imagenes/mesa4.jpg" alt="mesa4" class="farm-slide">
+                
+            </div>
+        </div>
+
+        <!-- TEXTO DEL ARTÍCULO -->
+        <article class="article-content">
+            <h4><strong>Descubriendo las historias que hay en cada taza:</strong></h4>
+            La mesa de catación es un espacio donde podemos detenernos a observar el café desde una perspectiva diferente. Cada muestra nos permite descubrir aromas, sabores, texturas y características que cuentan una parte de la historia de su origen.
+
+A través de la catación podemos conocer mejor nuestros cafés y apreciar el trabajo que existe detrás de cada grano. Desde las condiciones de la finca hasta los procesos realizados después de la cosecha, cada etapa tiene una influencia en el resultado final.
+
+Durante estas jornadas compartimos experiencias, analizamos diferentes perfiles y fortalecemos nuestro conocimiento sobre el café. Es un proceso que requiere atención, sensibilidad y curiosidad para descubrir todos los matices que puede ofrecer una taza.
+
+Para nosotros, catar también significa valorar el trabajo de nuestros productores. Cada café representa tiempo, dedicación y esfuerzo, y la mesa de catación se convierte en un espacio para reconocer todo ese trabajo.
+                 </p>
+            
+
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="blog.html" class="btn-orange">Volver al Blog</a>
+            </div>
+        </article>
+
+    </main>`n    </div>
+
+    <!-- BANNER PRE-PIE DE PÁGINA CON EL LOGO -->
+    <div class="pre-footer">
+        <img loading="lazy" src="../Imagenes/BLANCO%20CAFECITO1@300x.png" alt="Cafecito Logo">
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="main-footer">
+        <p>Correo : cafecitohuila@gmail.com</p>
+        <p>&copy; 2026 Cafecito. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- REDES SOCIALES FLOTANTES -->
+    <div class="floating-social">
+        <a href="https://www.facebook.com/cafecitohuila/?ref=PROFILE_EDIT_xav_ig_profile_page_web#" aria-label="Facebook" target="_blank"><img loading="lazy" src="../Imagenes/Facebook.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com/cafecito_huila/" aria-label="Instagram" target="_blank"><img loading="lazy" src="../Imagenes/Instagram.png" alt="Instagram"></a>
+        <a href="https://wa.me/573175163670" aria-label="WhatsApp" target="_blank"><img loading="lazy" src="../Imagenes/WhatSapp.png" alt="WhatsApp"></a>
+    </div>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
